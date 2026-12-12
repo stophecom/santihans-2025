@@ -15,6 +15,12 @@
 			url: 'https://www.ponzipotato.com',
 			image: '/images/ponzi-potato.webp',
 			tagline: 'Plant one potato, build an empire. A free incremental browser game.'
+		},
+		{
+			name: 'wichteln.xyz',
+			url: 'https://wichteln.xyz',
+			image: '/images/wichteln.png',
+			tagline: 'Organise your Secret Santa online. Fair draws, gift hints, no sign-up.'
 		}
 	];
 </script>
@@ -24,9 +30,9 @@
 	<meta property="og:title" content="Home - {appName}" />
 	<meta
 		name="description"
-		content="SANTiHANS GmbH is an independent studio from Basel, Switzerland, building and running scrt.link and Ponzi Potato."
+		content="SANTiHANS GmbH is an independent studio from Basel, Switzerland, building and running scrt.link, Ponzi Potato and wichteln.xyz."
 	/>
-	<meta name="keywords" content="santihans, scrt.link, ponzi potato" />
+	<meta name="keywords" content="santihans, scrt.link, ponzi potato, wichteln, secret santa" />
 
 	<meta property="og:url" content={page.url.href} />
 	<meta property="og:type" content="website" />
