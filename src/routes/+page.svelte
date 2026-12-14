@@ -21,6 +21,12 @@
 			url: 'https://wichteln.xyz',
 			image: '/images/wichteln.png',
 			tagline: 'Organise your Secret Santa online. Fair draws, gift hints, no sign-up.'
+		},
+		{
+			name: 'sharrr',
+			url: 'https://www.sharrr.com',
+			image: '/images/sharrr.webp',
+			tagline: 'Pretty secure file transfer. End-to-end encrypted, one-time download.'
 		}
 	];
 </script>
@@ -30,9 +36,12 @@
 	<meta property="og:title" content="Home - {appName}" />
 	<meta
 		name="description"
-		content="SANTiHANS GmbH is an independent studio from Basel, Switzerland, building and running scrt.link, Ponzi Potato and wichteln.xyz."
+		content="SANTiHANS GmbH is an independent studio from Basel, Switzerland, building and running scrt.link, sharrr, Ponzi Potato and wichteln.xyz."
 	/>
-	<meta name="keywords" content="santihans, scrt.link, ponzi potato, wichteln, secret santa" />
+	<meta
+		name="keywords"
+		content="santihans, scrt.link, sharrr, file transfer, ponzi potato, wichteln, secret santa"
+	/>
 
 	<meta property="og:url" content={page.url.href} />
 	<meta property="og:type" content="website" />
